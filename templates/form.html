@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		body {
+			height: 100vh;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+		}
+		.x {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			gap: 20px;
+		}
+		#inputan {
+			border: 1px solid black;
+			border-radius: 10px;
+			padding: 16px;
+			display: inline-flex;
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 12px;
+		}
+		.y {
+			display: flex;
+			justify-content: space-around;
+			gap: 4px;
+		}
+		.btn {
+			padding: 4px 8px;
+		}
+
+	</style>
+</head>
+<body>
+	<h2>INPUT TABLE KONTROL</h2>
+	<div class="x">
+		<form action="/simpan" method="post" id="inputan">
+			<div class="y">
+				<label>Tanggal:</label>
+				<input type="text" name="tanggal" placeholder="tanggal/bulan/tahun">
+			</div>
+			<div class="y">
+				<label>Kelas:</label>
+				<input type="text" name="kelas" placeholder="contoh: 11-IPA-11">
+			</div>
+			<div class="y">
+				<label>Keterangan:</label>
+				<textarea name="keterangan" rows="4" cols="30" placeholder="contoh: (Matlan) isikan materi apa selanjutnya ..."></textarea>
+			</div>
+			<button type="submit" class="btn">Simpan</button>
+		</form>
+		<form action="/daftar">
+			<button type="submit" class="btn">Lihat Tabel Kontrol</button>
+		</form>
+	</div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+    <form method="POST" action="/update/{{ data[0] }}">
+        <div class="y">
+            <label>Tanggal:</label>
+            <input type="text" name="tanggal" placeholder="tanggal/bulan/tahun" value="{{data[1]}}">
+        </div>
+        <div class="y">
+            <label>Kelas:</label>
+            <input type="text" name="kelas" placeholder="contoh: 11-IPA-11" value="{{data[2]}}">
+        </div>
+        <div class="y">
+            <label>Keterangan:</label>
+            <textarea name="keterangan" rows="4" cols="30" placeholder="contoh: (Matlan) isikan materi apa selanjutnya ...">{{data[3]}}</textarea>
+        </div>
+        <button type="submit" class="btn">Simpan</button>
+    </form>
+</body>
+</html>

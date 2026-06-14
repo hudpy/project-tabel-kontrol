@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+        table {
+            margin-top: 16px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        .btn {
+            padding: 4px 8px;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>TABEL KONTROL MATA PELAJARAN</h2>
+    <div>
+        <table>
+            <thead>
+<!--                 <th>ID</th> -->
+                <th>Tanggal</th>
+                <th>Kelas</th>
+                <th>Keterangan</th>
+                <td>Aksi</td>
+            </thead>
+            {% for row in data %}
+            <tbody>
+<!--                 <td>{{row[0]}}</td> -->
+                <td>{{row[1]}}</td>
+                <td>{{row[2]}}</td>
+                <td>{{row[3]}}</td>
+                <td style="display:flex">
+                    <form action="/edit/{{row[0]}}">
+                        <button type="submit">Edit</button>
+                    </form>|
+                    <form action="/delete/{{row[0]}}">
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tbody>
+            {% endfor %}
+        </table>
+        <form action="/">
+            <button type="submit" class="btn">Kembali</button>
+        </form>
+    </div>
+</body>
+</html>
